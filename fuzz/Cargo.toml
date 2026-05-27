@@ -1,0 +1,19 @@
+[package]
+name = "dioxus-mesh-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+dioxus-mesh-core = { path = "../crates/dioxus-mesh-core" }
+libfuzzer-sys = "0.4"
+
+[[bin]]
+name = "frame_decode"
+path = "fuzz_targets/frame_decode.rs"
+test = false
+doc = false
+bench = false

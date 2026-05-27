@@ -1,0 +1,22 @@
+[package]
+name = "dioxus-mesh-simple-connect"
+version = "0.1.0"
+description = "Simple Dioxus app demonstrating dioxus-mesh connection flow."
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+default = ["desktop", "mock-transport"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]
+mock-transport = ["dioxus-mesh/mock"]
+ble = ["dioxus-mesh/ble"]
+
+[dependencies]
+dioxus.workspace = true
+dioxus-mesh = { workspace = true, features = ["ble"] }
+
+[lints]
+workspace = true

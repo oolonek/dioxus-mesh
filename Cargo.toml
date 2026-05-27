@@ -1,0 +1,33 @@
+[workspace]
+members = [
+    "crates/dioxus-mesh",
+    "crates/dioxus-mesh-core",
+    "crates/dioxus-mesh-ble",
+    "examples/simple-connect",
+]
+exclude = ["fuzz"]
+resolver = "2"
+
+[workspace.package]
+authors = ["Pierre-Marie Allard"]
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/oolonek/dioxus-mesh"
+
+[workspace.dependencies]
+criterion = "0.5"
+dioxus = "0.7.9"
+dioxus-mesh = { path = "crates/dioxus-mesh" }
+dioxus-mesh-ble = { path = "crates/dioxus-mesh-ble" }
+dioxus-mesh-core = { path = "crates/dioxus-mesh-core" }
+
+[workspace.lints.rust]
+missing_docs = "deny"
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+nursery = { level = "deny", priority = -1 }
+cargo = { level = "deny", priority = -1 }
+multiple_crate_versions = "allow"

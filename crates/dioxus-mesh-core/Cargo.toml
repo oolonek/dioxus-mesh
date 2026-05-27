@@ -1,0 +1,27 @@
+[package]
+name = "dioxus-mesh-core"
+version = "0.1.0"
+description = "Core traits and shared types for Dioxus device-to-device mesh transports."
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["dioxus", "p2p", "mesh", "ble", "transport"]
+categories = ["network-programming", "asynchronous"]
+
+[features]
+default = []
+mock = []
+
+[dependencies]
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "framing"
+harness = false
+
+[lints]
+workspace = true

@@ -1,0 +1,21 @@
+[package]
+name = "dioxus-mesh-ble"
+version = "0.1.0"
+description = "BLE transport implementation for dioxus-mesh."
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["dioxus", "p2p", "mesh", "ble", "transport"]
+categories = ["network-programming", "asynchronous"]
+
+[features]
+default = ["mock"]
+mock = ["dioxus-mesh-core/mock"]
+
+[dependencies]
+dioxus-mesh-core.workspace = true
+
+[lints]
+workspace = true
